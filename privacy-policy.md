@@ -83,7 +83,7 @@ We may update this Privacy Policy periodically. We will notify users of signific
 
 If you have questions about this Privacy Policy or your data:
 
-**Email:** support@appnigma.com
+**Email:** appnigma34@gmail.com
 **App Developer:** Appnigma
 **Package Name:** com.appnigma.ingrai
 
